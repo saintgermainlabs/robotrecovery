@@ -1,0 +1,30 @@
+# Configuration template for physical servers.
+# Copy this file to physical-servers.conf and update the fields.
+# Use standard INI format. Sections define server aliases.
+# Lines starting with # are ignored.
+
+[hetzner-pve-1]
+SERVER_DESC="Proxmox VE Host 1"
+PUBLIC_IP="132.0.2.10"
+SERVER_NUMBER="123456"
+SERVER_SSH_KEY="~/.ssh/id_ed25519_proxmox"
+RESCUE_SSH_KEY_FP="aa:bb:cc:dd:ee:ff:11:22:33:44:55:66:77:88:99:bb"
+OOB_TYPE="hetzner-robot"
+WG_IP="10.10.10.1"
+VAULT_UNSEAL_KEYS_REF="op://vault/unseal/keys"
+DRIVE_1="nvme0n1"
+DRIVE_2="nvme1n1"
+NIC_1="eth0"
+
+[hetzner-ubuntu-1]
+SERVER_DESC="Ubuntu Server 1"
+PUBLIC_IP="112.0.2.20"
+SERVER_NUMBER="789012"
+SERVER_SSH_KEY="~/.ssh/id_ed25519_ubuntu"
+RESCUE_SSH_KEY_FP="bb:cc:dd:ee:ff:11:23:33:44:55:66:77:88:99:aa:bb"
+OOB_TYPE="hetzner-robot"
+WG_IP="10.0.0.1"
+VAULT_UNSEAL_KEYS_REF="op://vault/unseal/keys"
+DRIVE_1="nvme0n1"
+DRIVE_2="nvme1n1"
+NIC_1="eth0"
